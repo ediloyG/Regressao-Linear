@@ -95,7 +95,7 @@ O modelo melhora significativamente e explica 69% da variação do aluguel.
 pip install pandas numpy matplotlib seaborn scikit-learn
 ```
 
-Execute o notebook `Projeto6.ipynb`.
+Execute o notebook `Regressao_Linear.ipynb`.
 
 ---
 
